@@ -59,6 +59,10 @@ See more ›
 Gun Drilling
 Long, deep holes
 See more ›
+[사진 assets/img/product/sheet-metal/wireless_repeater_enclosure.jpg | Sheet Metal Enclosures]
+Sheet Metal Enclosures
+Enclosures, cases, covers
+See more ›
 [사진 assets/img/product/MCT/automation_equipment.png | Machining + Sheet Metal]
 Machining + Sheet Metal
 Machine frames, racks, enclosures
@@ -112,4 +116,5 @@ product.html
 research.html
 services-en.html
 services.html
+sheet-metal-enclosure-en.html
 tel:+821090772445

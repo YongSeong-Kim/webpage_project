@@ -34,6 +34,10 @@ MCT 가공
 판금 가공 (BSTM)
 레이저, 펀칭, 절곡, 용접
 자세히 보기 ›
+[사진 assets/img/product/sheet-metal/wireless_repeater_enclosure.jpg | 판금 함체 · 케이스 제작]
+판금 함체 · 케이스 제작
+센서·장비 함체, 케이스
+자세히 보기 ›
 [사진 assets/img/product/MCT/automation_equipment.png | 가공 · 판금 일괄 제작]
 가공 · 판금 일괄 제작
 장비 프레임, 랙, 함체
@@ -54,6 +58,10 @@ See more ›
 Sheet Metal (BSTM)
 Laser, punching, bending, welding
 See more ›
+[사진 assets/img/product/sheet-metal/wireless_repeater_enclosure.jpg | Sheet Metal Enclosures]
+Sheet Metal Enclosures
+Enclosures, cases, covers
+See more ›
 [사진 assets/img/product/MCT/automation_equipment.png | Machining + Sheet Metal]
 Machining + Sheet Metal
 Machine frames, racks, enclosures
@@ -73,6 +81,10 @@ CNC旋盤加工
 [사진 assets/img/factory/pega357.jpg | 板金加工（BSTM）]
 板金加工（BSTM）
 レーザー、パンチング、曲げ、溶接
+詳しく見る ›
+[사진 assets/img/product/sheet-metal/wireless_repeater_enclosure.jpg | 板金筐体・ケース製作]
+板金筐体・ケース製作
+筐体、ケース、カバー
 詳しく見る ›
 [사진 assets/img/product/MCT/automation_equipment.png | 加工・板金の一括製作]
 加工・板金の一括製作
@@ -235,5 +247,8 @@ product.html
 research.html
 services.html
 sheet-metal-en.html
+sheet-metal-enclosure-en.html
+sheet-metal-enclosure-ja.html
+sheet-metal-enclosure.html
 sheet-metal-ja.html
 sheet-metal.html
