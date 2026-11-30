@@ -1,0 +1,121 @@
+# sheet-metal-enclosure-en.html
+제목: Sheet Metal Enclosures and Cases, Korea - BSTM · ASTM Engineering
+설명: BSTM Sheet Metal, Incheon, Korea. Sheet metal enclosures, cases, covers and racks for sensors, telecom and control equipment. Laser cutting, bending, welding. Prototypes from 1 piece.
+
+## 글
+[사진 assets/img/company_logo/ASTM_LOGO_copy_trim.png | ASTM Engineering]
+[사진 assets/img/company_logo/bstm_sheetmetal.png | BSTM Sheet Metal]
+About
+가공 분야
+Product
+R&D
+Equipment
+Contact
+Language
+Kor
+Eng
+Ja
+Sheet Metal Enclosures
+Home
+Services
+Enclosures
+[사진 assets/img/product/sheet-metal/wireless_repeater_enclosure.jpg | Sheet Metal Enclosures - ASTM]
+We make sheet metal enclosures, cases and covers for sensors, telecom and control equipment. BSTM does the laser cutting, bending and welding, and ASTM Engineering makes the brackets and machined parts inside. We check the fit and ship it together.
+Request a quote
+[사진 assets/img/product/sheet-metal/Parcel_locker.jpg | Sheet Metal Enclosures - ASTM]
+[사진 assets/img/product/sheet-metal/server_rack.jpg | Sheet Metal Enclosures - ASTM]
+[사진 assets/img/product/sheet-metal/liquid_cooling_rack.jpg | Sheet Metal Enclosures - ASTM]
+What we make
+Sensor and telecom enclosures
+Control boxes, cases, covers
+Server racks, liquid cooling racks
+Large boxes like parcel lockers
+Work for enclosures
+Laser cutting, punching
+Bending, PEM insertion
+Welding (welding robot)
+Inner brackets and machined parts
+Please send
+Drawing (STEP, DWG, PDF)
+Quantity (prototype of 1 is ok)
+Material, finish, delivery date
+If a shape is hard to make, we suggest where to split or weld
+Request a quote
+Email us your drawing (PDF, DWG, STEP etc.), quantity and delivery date. We will check it and send a quote.
+Email:
+sskim@astm-eng.com
+· Phone:
++82 10 9077 2445
+Request a quote
+Other services
+[사진 assets/img/product/CNC/3.jpg | CNC Turning]
+CNC Turning
+Shafts, pins, bushings, flanges
+See more ›
+[사진 assets/img/product/MCT/4.jpg | CNC Milling]
+CNC Milling
+Aluminum housings, blocks, brackets
+See more ›
+[사진 assets/img/product/Gundrill/1.jpg | Gun Drilling]
+Gun Drilling
+Long, deep holes
+See more ›
+[사진 assets/img/factory/pega357.jpg | Sheet Metal (BSTM)]
+Sheet Metal (BSTM)
+Laser, punching, bending, welding
+See more ›
+[사진 assets/img/product/MCT/automation_equipment.png | Machining + Sheet Metal]
+Machining + Sheet Metal
+Machine frames, racks, enclosures
+See more ›
+Address
+140-25, Neungheodae-ro 625beon-gil, Namdong-gu
+Incheon, Republic of Korea
+Contact
+Phone
+:
++82 010 9077 2445
+Email
+:
+tedsskim@hanmail.net
+Email
+:
+sskim@astm-eng.com
+Opening Hours
+Mon-Sun
+:
+07AM- 08PM
+Follow Us
+© Copyright
+ASTM
+.
+All Rights Reserved
+Designed by Yongseong
+문의하기
+
+## 링크
+#
+about.html
+assets/img/product/sheet-metal/Parcel_locker.jpg
+assets/img/product/sheet-metal/liquid_cooling_rack.jpg
+assets/img/product/sheet-metal/server_rack.jpg
+assets/img/product/sheet-metal/wireless_repeater_enclosure.jpg
+cnc-turning-en.html
+contact.html
+contact.html#contact-form
+equipment.html
+gun-drilling-en.html
+https://www.instagram.com/astm.engineering/
+https://www.linkedin.com/in/seungsoo-kim-92091b19
+https://www.threads.com/@astm.engineering
+https://www.youtube.com/@ASTMEngineering
+index.html
+machining-and-sheet-metal-en.html
+mailto:sskim@astm-eng.com
+mct-machining-en.html
+product.html
+research.html
+services-en.html
+services.html
+sheet-metal-en.html
+tel:+821090772445

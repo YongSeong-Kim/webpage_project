@@ -22,6 +22,7 @@
 - [CNC Milling / MCT 가공](https://astm-eng.com/mct-machining-en) (Korean: https://astm-eng.com/mct-machining)
 - [Gun Drilling / 건드릴 가공](https://astm-eng.com/gun-drilling-en) (Korean: https://astm-eng.com/gun-drilling)
 - [Sheet Metal / 판금 가공](https://astm-eng.com/sheet-metal-en) (Korean: https://astm-eng.com/sheet-metal)
+- [Sheet Metal Enclosures / 판금 함체·케이스](https://astm-eng.com/sheet-metal-enclosure-en) (Korean: https://astm-eng.com/sheet-metal-enclosure)
 - [Machining + Sheet Metal / 가공 + 판금](https://astm-eng.com/machining-and-sheet-metal-en) (Korean: https://astm-eng.com/machining-and-sheet-metal)
 - [Contact / Request a quote](https://astm-eng.com/contact): inquiry form
 

@@ -59,6 +59,10 @@ CNC旋盤加工
 ガンドリル加工
 長く深い穴
 詳しく見る ›
+[사진 assets/img/product/sheet-metal/wireless_repeater_enclosure.jpg | 板金筐体・ケース製作]
+板金筐体・ケース製作
+筐体、ケース、カバー
+詳しく見る ›
 [사진 assets/img/product/MCT/automation_equipment.png | 加工・板金の一括製作]
 加工・板金の一括製作
 装置フレーム、ラック、筐体
@@ -112,4 +116,5 @@ product.html
 research.html
 services-ja.html
 services.html
+sheet-metal-enclosure-ja.html
 tel:+821090772445

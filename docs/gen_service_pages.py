@@ -103,6 +103,28 @@ PAGES = [
         ("Past work", ["Server racks, liquid cooling racks", "Wireless repeater enclosures", "Parcel lockers", "Automation machine frames", "Pressure vessels"]),
         ("Also in house", ["CNC turning, milling, gun drilling (ASTM Engineering)"]),
       ])),
+  dict(slug="sheet-metal-enclosure", photos=["product/sheet-metal/wireless_repeater_enclosure.jpg", "product/sheet-metal/Parcel_locker.jpg", "product/sheet-metal/server_rack.jpg", "product/sheet-metal/liquid_cooling_rack.jpg"],
+    ko=dict(
+      title="판금 함체 · 케이스 제작 (인천) - BSTM · ASTM엔지니어링",
+      desc="인천 남동공단 BSTM 판금. 센서·통신장비·제어 함체, 케이스, 커버, 랙을 레이저 절단, 절곡, 용접으로 제작. 시제품 1개부터 도면 주시면 견적드립니다.",
+      h1="판금 함체 · 케이스 제작", crumb="함체 · 케이스",
+      lead="센서, 통신장비, 제어반 같은 장비를 넣는 함체와 케이스, 커버를 판금으로 만듭니다. 레이저 절단, 절곡, 용접은 BSTM에서, 안에 들어가는 브라켓과 가공 부품은 ASTM엔지니어링에서 같이 만들어 맞춰 본 뒤 납품합니다.",
+      sections=[
+        ("만드는 것", ["센서·통신장비 함체", "제어 함체, 케이스, 커버", "서버 랙, 수냉 랙", "무인 택배함 같은 큰 함체"]),
+        ("함체 작업", ["레이저 절단, 펀칭", "절곡, PEM 압입", "용접 (용접 로봇)", "안쪽 브라켓·가공 부품 같이 제작"]),
+        ("문의 주실 것", ["도면 (STEP, DWG, PDF)", "수량 (시제품 1개도 가능)", "재질, 표면 마감, 납기", "만들기 어려운 곳은 분할·용접 위치를 같이 상의"]),
+      ]),
+    ja={'title': '板金筐体・ケース製作（韓国・仁川）- BSTM・ASTMエンジニアリング', 'desc': '韓国・仁川のBSTM板金。センサー・通信機器・制御用の筐体、ケース、カバー、ラックをレーザー切断、曲げ、溶接で製作します。試作1台から、図面をお送りいただければお見積りします。', 'h1': '板金筐体・ケース製作', 'crumb': '筐体・ケース', 'lead': 'センサー、通信機器、制御盤などを収める筐体、ケース、カバーを板金で製作します。レーザー切断、曲げ、溶接はBSTMで、内部のブラケットや加工部品はASTMエンジニアリングで一緒に製作し、組み付けを確認してから納品します。', 'sections': [('製作するもの', ['センサー・通信機器の筐体', '制御用筐体、ケース、カバー', 'サーバーラック、水冷ラック', '宅配ロッカーなど大型の筐体']), ('筐体の作業', ['レーザー切断、パンチング', '曲げ、PEM圧入', '溶接（溶接ロボット）', '内部ブラケット・加工部品も製作']), ('お問い合わせ時に', ['図面（STEP、DWG、PDF）', '数量（試作1台から）', '材質、表面仕上げ、納期', '難しい形状は分割・溶接位置をご相談'])]},
+    en=dict(
+      title="Sheet Metal Enclosures and Cases, Korea - BSTM · ASTM Engineering",
+      desc="BSTM Sheet Metal, Incheon, Korea. Sheet metal enclosures, cases, covers and racks for sensors, telecom and control equipment. Laser cutting, bending, welding. Prototypes from 1 piece.",
+      h1="Sheet Metal Enclosures", crumb="Enclosures",
+      lead="We make sheet metal enclosures, cases and covers for sensors, telecom and control equipment. BSTM does the laser cutting, bending and welding, and ASTM Engineering makes the brackets and machined parts inside. We check the fit and ship it together.",
+      sections=[
+        ("What we make", ["Sensor and telecom enclosures", "Control boxes, cases, covers", "Server racks, liquid cooling racks", "Large boxes like parcel lockers"]),
+        ("Work for enclosures", ["Laser cutting, punching", "Bending, PEM insertion", "Welding (welding robot)", "Inner brackets and machined parts"]),
+        ("Please send", ["Drawing (STEP, DWG, PDF)", "Quantity (prototype of 1 is ok)", "Material, finish, delivery date", "If a shape is hard to make, we suggest where to split or weld"]),
+      ])),
   dict(slug="machining-and-sheet-metal", photos=["product/MCT/automation_equipment.png", "product/sheet-metal/automation_machine_frame.png", "product/sheet-metal/server_rack.jpg", "factory/floor.jpg"],
     ko=dict(
       title="가공 · 판금 일괄 제작 - ASTM엔지니어링 · BSTM",
@@ -142,6 +164,7 @@ CARD_TEXT = {  # 카드에 쓰는 짧은 설명
   "mct-machining": ("알루미늄 하우징, 블록, 브래킷", "Aluminum housings, blocks, brackets", "アルミハウジング、ブロック、ブラケット"),
   "gun-drilling": ("길고 깊은 구멍", "Long, deep holes", "長く深い穴"),
   "sheet-metal": ("레이저, 펀칭, 절곡, 용접", "Laser, punching, bending, welding", "レーザー、パンチング、曲げ、溶接"),
+  "sheet-metal-enclosure": ("센서·장비 함체, 케이스", "Enclosures, cases, covers", "筐体、ケース、カバー"),
   "machining-and-sheet-metal": ("장비 프레임, 랙, 함체", "Machine frames, racks, enclosures", "装置フレーム、ラック、筐体"),
 }
 

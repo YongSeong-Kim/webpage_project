@@ -57,6 +57,10 @@ MCT 가공
 판금 가공 (BSTM)
 레이저, 펀칭, 절곡, 용접
 자세히 보기 ›
+[사진 assets/img/product/sheet-metal/wireless_repeater_enclosure.jpg | 판금 함체 · 케이스 제작]
+판금 함체 · 케이스 제작
+센서·장비 함체, 케이스
+자세히 보기 ›
 Address
 140-25, Neungheodae-ro 625beon-gil, Namdong-gu
 Incheon, Republic of Korea
@@ -104,5 +108,6 @@ mct-machining.html
 product.html
 research.html
 services.html
+sheet-metal-enclosure.html
 sheet-metal.html
 tel:+821090772445

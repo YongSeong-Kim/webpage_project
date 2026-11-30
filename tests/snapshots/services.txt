@@ -35,6 +35,10 @@ MCT 가공
 판금 가공 (BSTM)
 레이저, 펀칭, 절곡, 용접
 자세히 보기 ›
+[사진 assets/img/product/sheet-metal/wireless_repeater_enclosure.jpg | 판금 함체 · 케이스 제작]
+판금 함체 · 케이스 제작
+센서·장비 함체, 케이스
+자세히 보기 ›
 [사진 assets/img/product/MCT/automation_equipment.png | 가공 · 판금 일괄 제작]
 가공 · 판금 일괄 제작
 장비 프레임, 랙, 함체
@@ -90,5 +94,6 @@ mct-machining.html
 product.html
 research.html
 services.html
+sheet-metal-enclosure.html
 sheet-metal.html
 tel:+821090772445
