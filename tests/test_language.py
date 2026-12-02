@@ -8,6 +8,7 @@
 - PR #38: .html 없는 주소에서 언어 페이지끼리 계속 새로고침
 - PR #39: 영어 페이지인데 메뉴·연락처가 한국어
 - PR #40: 한국어 분야 페이지 → 연구개발로 가면 영어로 바뀜
+- 메인 화면 언어별 주소(/, /en, /ja): 처음 온 사람은 브라우저 언어 쪽 메인으로 한 번만 옮김
 """
 import re
 import sys
@@ -163,6 +164,44 @@ class LanguageTest(unittest.TestCase):
         self.open("/research?lang=ko")
         self.assert_lang("ko")
 
+    def test_main_first_visit_follows_browser_language(self):
+        """처음 온 사람: 브라우저가 영어면 /en, 일본어면 /ja, 한국어면 / 그대로 (한 번만 옮김)"""
+        for locale, want_path, want_lang in (("en-US", "/en", "en"), ("ja-JP", "/ja", "ja"), ("ko-KR", "/", "ko")):
+            with self.subTest(locale=locale):
+                ctx = self.browser.new_context(locale=locale)
+                ctx.route(re.compile(r"^https?://(?!127\.0\.0\.1)"), lambda r: r.abort())
+                page, navs = ctx.new_page(), []
+                page.on("framenavigated", lambda f: f == page.main_frame and navs.append(f.url))
+                try:
+                    page.goto(BASE + "/", wait_until="load")
+                    page.wait_for_timeout(1200)
+                    page.wait_for_load_state("load")
+                    self.assertEqual(page.url.replace(BASE, "") or "/", want_path)
+                    self.assertEqual(page.evaluate("document.documentElement.lang"), want_lang)
+                    self.assertLessEqual(len(navs), 2, f"페이지가 계속 바뀜: {navs}")
+                finally:
+                    ctx.close()
+
+    def test_main_language_menu_and_direct_links(self):
+        """메인에서 언어 메뉴를 누르면 /en·/ja·/ 로, 직접 /ja 로 온 사람은 그대로 일본어"""
+        self.open("/ja")
+        self.assertEqual(self.path(), "/ja")
+        self.assert_lang("ja")
+        self.assertTrue(self.page.locator("#for-japan").count(), "일본 손님 칸 없음")
+        self.click_lang("ko")
+        self.assertEqual(self.path(), "/")
+        self.assert_lang("ko")
+        self.assertEqual(self.page.locator("#for-japan").count(), 0)
+        self.click_lang("en")
+        self.assertEqual(self.path(), "/en")
+        self.assert_lang("en")
+        # 고른 언어 기억: 다른 메뉴 갔다가 로고(/)를 눌러도 영어 메인
+        self.open("/about")
+        self.assert_lang("en")
+        self.open("/")
+        self.assertEqual(self.path(), "/en")
+        self.assert_no_loop(2)
+
     def test_every_page_loads_without_script_errors(self):
         for p in sitemap_paths():
             with self.subTest(page=p):
@@ -170,7 +209,8 @@ class LanguageTest(unittest.TestCase):
                 self.page.evaluate("localStorage.clear()") if self.page.url.startswith(BASE) else None
                 self.open(p)
                 self.assertEqual(self.errors, [], f"{p} 스크립트 오류")
-                self.assert_no_loop(1)
+                # 메인(/)은 처음 온 영어 브라우저를 /en 으로 한 번 옮긴다
+                self.assert_no_loop(2 if p == "/" else 1)
                 self.assertTrue(self.page.locator("#navbar").count(), f"{p} 메뉴 없음")
 
 

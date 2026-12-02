@@ -88,6 +88,7 @@ https://www.linkedin.com/in/seungsoo-kim-92091b19
 https://www.threads.com/@astm.engineering
 https://www.youtube.com/@ASTMEngineering
 index.html
+ja.html
 machining-and-sheet-metal-ja.html
 mailto:sskim@astm-eng.com
 mct-machining-ja.html

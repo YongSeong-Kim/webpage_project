@@ -94,6 +94,7 @@ assets/img/product/Gundrill/2.jpg
 cnc-turning-en.html
 contact.html
 contact.html#contact-form
+en.html
 equipment.html
 https://www.instagram.com/astm.engineering/
 https://www.linkedin.com/in/seungsoo-kim-92091b19

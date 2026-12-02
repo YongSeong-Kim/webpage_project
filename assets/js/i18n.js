@@ -476,6 +476,16 @@
     const q = new URLSearchParams(location.search).get("lang");
     if (q && SUPPORTED.includes(q.toLowerCase())) localStorage.setItem(STORAGE_KEY, q.toLowerCase());
     let lang = getInitialLang();
+    // 메인 화면(/)에 처음 온 사람은 브라우저 언어 쪽 메인(/en, /ja)으로 한 번 보내 준다.
+    // 검색 로봇은 보내지 않는다 (로봇이 /를 영어판으로 착각하지 않게).
+    const isBot = /bot|crawl|spider|slurp|yeti|daum|mediapartners|lighthouse/i.test(navigator.userAgent || "");
+    if (document.querySelector('meta[name="astm-lang-auto"]') && pageLang() && !localStorage.getItem(STORAGE_KEY) && !isBot) {
+      const want = normalizeLang(navigator.language || "en");
+      if (want !== pageLang()) {
+        const target = alternateFor(want);
+        if (target) { localStorage.setItem(STORAGE_KEY, want); location.replace(target); return; }
+      }
+    }
     // 사용자가 언어를 직접 고른 적이 있으면, 그 언어의 짝 페이지로 옮긴다 (검색 로봇은 해당 없음)
     if (pageLang() && localStorage.getItem(STORAGE_KEY)) {
       const target = alternateFor(lang);

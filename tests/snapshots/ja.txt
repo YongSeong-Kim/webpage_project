@@ -1,0 +1,140 @@
+# ja.html
+제목: 韓国・仁川の切削加工・板金加工 | ASTMエンジニアリング・BSTM
+설명: 韓国・仁川で20年。CNC旋盤・マシニング・ガンドリル加工（ASTMエンジニアリング）と、レーザー切断・曲げ・溶接の板金加工（BSTM）を一か所で。図面をお送りいただければお見積りします。
+
+## 글
+[사진 assets/img/company_logo/ASTM_LOGO_copy_trim.png | ASTM Engineering]
+[사진 assets/img/company_logo/bstm_sheetmetal_transparent.png | BSTM Sheet Metal]
+会社紹介
+加工分野
+製品
+研究開発
+設備
+お問い合わせ
+言語
+Kor
+Eng
+Ja
+ASTM & BSTMへようこそ
+当社は金属製造の専門企業として、先進的な生産・加工により多様なお客様のニーズに対応します。
+ASTM Engineering
+は高精度のCNCマシニングおよびCNC旋盤ソリューションを提供します。
+BSTM Sheet Metal
+は板金加工、溶接、塗装を提供します。
+お問い合わせ
+もっと見る
+20年間、お客様とともにものづくりを続けてきました
+CNC旋盤、マシニングセンタ、ガンドリル加工から、レーザー切断、曲げ、溶接まで。
+切削部品と板金部品を一か所でつくるため、納期と品質をまとめて管理します。
+20年の経験で、初めてご依頼いただく部品も丁寧におつくりします。
+お問い合わせ
+日本のお客様へ
+韓国・仁川の自社工場で、切削加工（CNC旋盤・マシニング・ガンドリル）と板金加工（レーザー切断・曲げ・溶接）をまとめてお受けしています。
+RK様をはじめ、日本のお客様の部品を製作しています。
+図面（DXF・DWG・STEP・PDF）をメールでお送りいただければ、お見積りいたします。
+切削部品と板金部品を一か所で製作できるので、別々に手配する手間が減ります。
+日本語・英語でのお問い合わせも承ります。
+sskim@astm-eng.com
+加工分野を見る
+会社概要
+当社のビジョンは、世界の製造業において革新と品質をリードする企業になることです。顧客中心の姿勢と先端技術により信頼を獲得し、産業革新を推進しながら持続的な成長を目指します。
+顧客満足の最大化
+生産効率の向上
+革新的な製品開発
+加工分野
+[사진 assets/img/product/CNC/3.jpg | CNC旋盤加工]
+CNC旋盤加工
+シャフト、ピン、ブッシュ、フランジ
+詳しく見る ›
+[사진 assets/img/product/MCT/4.jpg | マシニング加工]
+マシニング加工
+アルミハウジング、ブロック、ブラケット
+詳しく見る ›
+[사진 assets/img/product/Gundrill/1.jpg | ガンドリル加工]
+ガンドリル加工
+長く深い穴
+詳しく見る ›
+[사진 assets/img/factory/pega357.jpg | 板金加工（BSTM）]
+板金加工（BSTM）
+レーザー、パンチング、曲げ、溶接
+詳しく見る ›
+[사진 assets/img/product/sheet-metal/wireless_repeater_enclosure.jpg | 板金筐体・ケース製作]
+板金筐体・ケース製作
+筐体、ケース、カバー
+詳しく見る ›
+[사진 assets/img/product/MCT/automation_equipment.png | 加工・板金の一括製作]
+加工・板金の一括製作
+装置フレーム、ラック、筐体
+詳しく見る ›
+製品
+CNC
+MCT
+Gundrill
+板金
+研究開発
+ハーモニックギア
+サイクロイドギア
+プラネタリギア
+もっと見る
+設備
+CNC用
+加工用
+ガンドリル用
+AMADA PEGA-357
+AMADA RG-100
+取引先
+[사진 assets/img/clients/toshiba.gif | ]
+[사진 assets/img/clients/rk_logo.png | ]
+[사진 assets/img/clients/harmo.svg | ]
+[사진 assets/img/clients/worldstartech.png | ]
+[사진 assets/img/clients/mini-circuits.png | ]
+[사진 assets/img/clients/pektron.png | ]
+[사진 assets/img/clients/grace-design.svg | ]
+住所
+大韓民国 仁川広域市 南洞区
+能許大路625番ギル 140-25
+連絡先
+電話
+:
++82 010 9077 2445
+メール
+:
+tedsskim@hanmail.net
+メール
+:
+sskim@astm-eng.com
+営業時間
+月-日
+:
+07AM- 08PM
+フォロー
+© Copyright
+ASTM
+.
+無断転載を禁じます
+Designed by Yongseong
+お問い合わせ
+
+## 링크
+#
+#heroCarousel
+about.html
+cnc-turning-ja.html
+contact.html
+contact.html#contact-form
+equipment.html
+gun-drilling-ja.html
+https://www.instagram.com/astm.engineering/
+https://www.linkedin.com/in/seungsoo-kim-92091b19
+https://www.threads.com/@astm.engineering
+https://www.youtube.com/@ASTMEngineering
+index.html
+machining-and-sheet-metal-ja.html
+mailto:sskim@astm-eng.com
+mct-machining-ja.html
+product.html
+research.html
+services-ja.html
+services.html
+sheet-metal-enclosure-ja.html
+sheet-metal-ja.html

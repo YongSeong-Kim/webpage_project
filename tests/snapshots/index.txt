@@ -5,13 +5,13 @@
 ## 글
 [사진 assets/img/company_logo/ASTM_LOGO_copy_trim.png | ASTM Engineering]
 [사진 assets/img/company_logo/bstm_sheetmetal_transparent.png | BSTM Sheet Metal]
-About
+회사소개
 가공 분야
-Product
-R&D
-Equipment
-Contact
-Language
+제품
+연구개발
+설비
+문의
+언어
 Kor
 Eng
 Ja
@@ -22,17 +22,17 @@ ASTM Engineering
 BSTM Sheet Metal
 은 판금 가공, 용접, 도장을 제공합니다.
 문의하기
-Read More
+더 보기
 20년 동안 고객과 함께 만들어 왔습니다
 CNC 선반, 머시닝센터, 건드릴 가공부터 레이저 절단, 절곡, 용접까지.
 가공 부품과 판금 부품을 한 곳에서 만들기 때문에 일정과 품질을 함께 챙깁니다.
 20년 동안 쌓아 온 경험으로, 처음 맡기시는 부품도 꼼꼼하게 만듭니다.
 문의하기
-About Us
-Our vision is to become a leader in innovation and quality in the global manufacturing industry.We aim to gain our customers' trust through a customer-centric approach and cutting-edge technology, leading industrial innovation, and pursuing sustainable growth.
-Maximize Customer Satisfaction
-Improve Production Efficiency
-Innovative Product Development
+회사 소개
+당사의 비전은 글로벌 제조 산업에서 혁신과 품질을 선도하는 기업이 되는 것입니다. 고객 중심의 접근과 첨단 기술을 바탕으로 신뢰를 쌓고, 산업 혁신을 이끌며 지속 가능한 성장을 추구합니다.
+고객 만족 극대화
+생산 효율 향상
+혁신적인 제품 개발
 가공 분야
 [사진 assets/img/product/CNC/3.jpg | CNC 선반 가공]
 CNC 선반 가공
@@ -106,23 +106,23 @@ CNC旋盤加工
 加工・板金の一括製作
 装置フレーム、ラック、筐体
 詳しく見る ›
-Products
+제품
 CNC
 MCT
 Gundrill
-Sheet Metal
-Research & Development
-Harmonic Gear
-Cycloid Gear
-Planetary Gear
-Read More
-Equipments
-For CNC
-For Machining
-For Gundrill
+판금
+연구개발
+하모닉 기어
+사이클로이드 기어
+유성 기어
+더 보기
+설비
+CNC용
+가공용
+건드릴용
 AMADA PEGA-357
 AMADA RG-100
-Clients
+고객사
 [사진 assets/img/clients/toshiba.gif | ]
 [사진 assets/img/clients/rk_logo.png | ]
 [사진 assets/img/clients/harmo.svg | ]
@@ -130,28 +130,28 @@ Clients
 [사진 assets/img/clients/mini-circuits.png | ]
 [사진 assets/img/clients/pektron.png | ]
 [사진 assets/img/clients/grace-design.svg | ]
-Address
-140-25, Neungheodae-ro 625beon-gil, Namdong-gu
-Incheon, Republic of Korea
-Contact
-Phone
+주소
+대한민국 인천광역시 남동구
+능허대로625번길 140-25
+연락처
+전화
 :
 +82 010 9077 2445
-Email
+이메일
 :
 tedsskim@hanmail.net
-Email
+이메일
 :
 sskim@astm-eng.com
-Opening Hours
-Mon-Sun
+운영 시간
+월-일
 :
 07AM- 08PM
-Follow Us
+소셜
 © Copyright
 ASTM
 .
-All Rights Reserved
+모든 권리 보유
 Designed by Yongseong
 문의하기
 

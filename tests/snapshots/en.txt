@@ -1,0 +1,130 @@
+# en.html
+제목: CNC Machining &amp; Sheet Metal in Incheon, Korea | ASTM Engineering · BSTM
+설명: ASTM Engineering in Incheon, Korea: CNC turning, CNC milling and gun drilling for 20 years, plus laser cutting, bending and welding at BSTM Sheet Metal. Send us your drawing for a quote.
+
+## 글
+[사진 assets/img/company_logo/ASTM_LOGO_copy_trim.png | ASTM Engineering]
+[사진 assets/img/company_logo/bstm_sheetmetal_transparent.png | BSTM Sheet Metal]
+About
+Services
+Product
+R&D
+Equipment
+Contact
+Language
+Kor
+Eng
+Ja
+Welcome to ASTM & BSTM
+Our company specializes in metal manufacturing, meeting diverse customer demands through advanced production and processing.
+ASTM Engineering
+delivers precision CNC machining and CNC turning solutions.
+BSTM Sheet Metal
+provides sheet metal fabrication, welding, and painting.
+Contact Us
+Read More
+Building parts with our customers for 20 years
+From CNC turning, machining center milling and gun drilling to laser cutting, bending and welding.
+We make machined parts and sheet metal parts in one place, so schedules and quality are managed together.
+With 20 years of experience, we build every part with care, including the first one you send us.
+Contact Us
+About Us
+Our vision is to become a leader in innovation and quality in the global manufacturing industry. We aim to gain our customers' trust through a customer-centric approach and cutting-edge technology, leading industrial innovation, and pursuing sustainable growth.
+Maximize Customer Satisfaction
+Improve Production Efficiency
+Innovative Product Development
+Services
+[사진 assets/img/product/CNC/3.jpg | CNC Turning]
+CNC Turning
+Shafts, pins, bushings, flanges
+See more ›
+[사진 assets/img/product/MCT/4.jpg | CNC Milling]
+CNC Milling
+Aluminum housings, blocks, brackets
+See more ›
+[사진 assets/img/product/Gundrill/1.jpg | Gun Drilling]
+Gun Drilling
+Long, deep holes
+See more ›
+[사진 assets/img/factory/pega357.jpg | Sheet Metal (BSTM)]
+Sheet Metal (BSTM)
+Laser, punching, bending, welding
+See more ›
+[사진 assets/img/product/sheet-metal/wireless_repeater_enclosure.jpg | Sheet Metal Enclosures]
+Sheet Metal Enclosures
+Enclosures, cases, covers
+See more ›
+[사진 assets/img/product/MCT/automation_equipment.png | Machining + Sheet Metal]
+Machining + Sheet Metal
+Machine frames, racks, enclosures
+See more ›
+Products
+CNC
+MCT
+Gundrill
+Sheet Metal
+Research & Development
+Harmonic Gear
+Cycloid Gear
+Planetary Gear
+Read More
+Equipments
+For CNC
+For Machining
+For Gundrill
+AMADA PEGA-357
+AMADA RG-100
+Clients
+[사진 assets/img/clients/toshiba.gif | ]
+[사진 assets/img/clients/rk_logo.png | ]
+[사진 assets/img/clients/harmo.svg | ]
+[사진 assets/img/clients/worldstartech.png | ]
+[사진 assets/img/clients/mini-circuits.png | ]
+[사진 assets/img/clients/pektron.png | ]
+[사진 assets/img/clients/grace-design.svg | ]
+Address
+140-25, Neungheodae-ro 625beon-gil, Namdong-gu
+Incheon, Republic of Korea
+Contact
+Phone
+:
++82 010 9077 2445
+Email
+:
+tedsskim@hanmail.net
+Email
+:
+sskim@astm-eng.com
+Opening Hours
+Mon-Sun
+:
+07AM- 08PM
+Follow Us
+© Copyright
+ASTM
+.
+All Rights Reserved
+Designed by Yongseong
+Contact Us
+
+## 링크
+#
+#heroCarousel
+about.html
+cnc-turning-en.html
+contact.html
+contact.html#contact-form
+equipment.html
+gun-drilling-en.html
+https://www.instagram.com/astm.engineering/
+https://www.linkedin.com/in/seungsoo-kim-92091b19
+https://www.threads.com/@astm.engineering
+https://www.youtube.com/@ASTMEngineering
+index.html
+machining-and-sheet-metal-en.html
+mct-machining-en.html
+product.html
+research.html
+services.html
+sheet-metal-en.html
+sheet-metal-enclosure-en.html

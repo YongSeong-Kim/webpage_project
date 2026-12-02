@@ -168,6 +168,8 @@ CARD_TEXT = {  # 카드에 쓰는 짧은 설명
   "machining-and-sheet-metal": ("장비 프레임, 랙, 함체", "Machine frames, racks, enclosures", "装置フレーム、ラック、筐体"),
 }
 
+HOME = {"ko": "index.html", "en": "en.html", "ja": "ja.html"}   # 언어별 메인 (docs/gen_main_pages.py)
+
 def url(slug, lang):
     return f"{slug}.html" if lang == "ko" else f"{slug}-{lang}.html"
 
@@ -281,7 +283,7 @@ def build(p, lang):
           </div>""" for h, items in c["sections"])
     main = f"""  <main id="main">
 
-{crumbs(lang, c['h1'], [(n['home'], 'index.html'), (n['hub'], url('services', lang)), (c['crumb'], None)])}
+{crumbs(lang, c['h1'], [(n['home'], HOME[lang]), (n['hub'], url('services', lang)), (c['crumb'], None)])}
     <section class="svc">
       <div class="container">
 
@@ -331,7 +333,7 @@ def build_hub(lang):
                      SITE + "assets/img/factory/floor.jpg", ld)
     main = f"""  <main id="main">
 
-{crumbs(lang, n['hub'], [(n['home'], 'index.html'), (n['hub'], None)])}
+{crumbs(lang, n['hub'], [(n['home'], HOME[lang]), (n['hub'], None)])}
     <section class="svc">
       <div class="container">
         <p class="svc-lead">{esc(n['hub_lead'])}</p>
