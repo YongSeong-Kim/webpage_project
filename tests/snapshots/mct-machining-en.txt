@@ -97,6 +97,7 @@ assets/img/product/MCT/8.jpg
 cnc-turning-en.html
 contact.html
 contact.html#contact-form
+en.html
 equipment.html
 gun-drilling-en.html
 https://www.instagram.com/astm.engineering/
