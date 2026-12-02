@@ -22,3 +22,5 @@ jobs:
           python -m playwright install --with-deps chromium
       - name: 언어 전환 시험 (실제 브라우저)
         run: python3 tests/test_language.py
+      - name: 확대·축소·휴대폰 화면 시험 (실제 브라우저)
+        run: python3 tests/test_layout.py
