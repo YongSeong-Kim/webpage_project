@@ -10,6 +10,7 @@
 - PR #40: 한국어 분야 페이지 → 연구개발로 가면 영어로 바뀜
 - 메인 화면 언어별 주소(/, /en, /ja): 처음 온 사람은 브라우저 언어 쪽 메인으로 한 번만 옮김
 """
+import os
 import re
 import sys
 import threading
@@ -39,7 +40,8 @@ class LanguageTest(unittest.TestCase):
         cls.httpd = serve(PORT)
         threading.Thread(target=cls.httpd.serve_forever, daemon=True).start()
         cls.pw = sync_playwright().start()
-        cls.browser = cls.pw.chromium.launch()
+        # PW_CHANNEL=chrome 이면 컴퓨터에 깔린 Chrome을 씀 (GitHub Actions)
+        cls.browser = cls.pw.chromium.launch(channel=os.environ.get("PW_CHANNEL") or None)
 
     @classmethod
     def tearDownClass(cls):

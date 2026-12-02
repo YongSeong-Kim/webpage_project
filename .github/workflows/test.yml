@@ -18,9 +18,14 @@ jobs:
         run: python3 tests/check_site.py
       - name: 브라우저 준비
         run: |
+          # GitHub 서버에 이미 깔린 Google Chrome을 쓴다 (크로미움을 새로 받고 설치하면 3분 넘게 걸림)
           pip install playwright==1.48.0
-          python -m playwright install --with-deps chromium
+          google-chrome --version
       - name: 언어 전환 시험 (실제 브라우저)
+        env:
+          PW_CHANNEL: chrome
         run: python3 tests/test_language.py
       - name: 확대·축소·휴대폰 화면 시험 (실제 브라우저)
+        env:
+          PW_CHANNEL: chrome
         run: python3 tests/test_layout.py
