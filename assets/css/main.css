@@ -281,7 +281,7 @@ section {
   }
 
   .header .logo .logo-img--bstm {
-    height: 44px;
+    height: 40px;
   }
 }
 
@@ -310,7 +310,7 @@ section {
 }
 
 .header .logo .logo-img--bstm {
-  height: 52px;
+  height: 47px;
 }
 
 .header .logo .logo-img:last-child {
@@ -336,7 +336,7 @@ section {
 /*--------------------------------------------------------------
 # Desktop Navigation
 --------------------------------------------------------------*/
-@media (min-width: 1280px) {
+@media (min-width: 1100px) {
   .navbar {
     padding: 0;
   }
@@ -544,7 +544,7 @@ section {
   visibility: visible;
 }
 
-@media (max-width: 1279px) {
+@media (max-width: 1099px) {
   /* keep language menu visible but not interfering with mobile nav overlay */
   .navbar-language {
     position: relative;
@@ -552,7 +552,7 @@ section {
   }
 }
 
-@media (min-width: 1280px) and (max-width: 1366px) {
+@media (min-width: 1100px) and (max-width: 1366px) {
   .navbar .language .language ul {
     left: -90%;
   }
@@ -562,7 +562,7 @@ section {
   }
 }
 
-@media (min-width: 1280px) {
+@media (min-width: 1100px) {
 
   .mobile-nav-show,
   .mobile-nav-hide {
@@ -573,7 +573,7 @@ section {
 /*--------------------------------------------------------------
 # Mobile Navigation
 --------------------------------------------------------------*/
-@media (max-width: 1279px) {
+@media (max-width: 1099px) {
   .navbar {
     position: fixed;
     top: 0;
@@ -947,7 +947,7 @@ section {
 #hero .carousel-item {
   width: 100%;
   height: auto;
-  min-height: 70vh;
+  min-height: max(70vh, 480px);
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -1053,7 +1053,7 @@ section {
   width: 12px;
   height: 12px;
   border-radius: 50px;
-  margin-bottom: 180px;
+  margin-bottom: 20px;
   opacity: 0.2;
 }
 

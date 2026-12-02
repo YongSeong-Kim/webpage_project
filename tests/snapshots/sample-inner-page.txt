@@ -4,7 +4,7 @@
 
 ## 글
 [사진 assets/img/company_logo/ASTM_LOGO_copy_trim.png | ASTM Engineering]
-[사진 assets/img/company_logo/bstm_sheetmetal.png | BSTM Sheet Metal]
+[사진 assets/img/company_logo/bstm_sheetmetal_transparent.png | BSTM Sheet Metal]
 Home
 About
 Menu
