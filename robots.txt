@@ -29,3 +29,5 @@ User-agent: Yeti
 Allow: /
 
 Sitemap: https://astm-eng.com/sitemap.xml
+
+#DaumWebMasterTool:3d7acabfd70d1df092491257dd5bbfe2193d94d65cfe77eaa372c91f1d7ac980:oW+yrwCS+9DULdsqgYwCxw==
