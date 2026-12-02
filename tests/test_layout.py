@@ -14,6 +14,7 @@ GitHub Actions에서 배포 전에 돈다.
 - 125% 확대에서 메뉴가 ≡ 버튼으로 바뀌었음 (기준 1280px)
 - 크게 확대하면 첫 화면 제목이 위 메뉴에 붙었음
 """
+import os
 import re
 import sys
 import threading
@@ -107,7 +108,8 @@ class LayoutTest(unittest.TestCase):
         cls.httpd = serve(PORT)
         threading.Thread(target=cls.httpd.serve_forever, daemon=True).start()
         cls.pw = sync_playwright().start()
-        cls.browser = cls.pw.chromium.launch()
+        # PW_CHANNEL=chrome 이면 컴퓨터에 깔린 Chrome을 씀 (GitHub Actions)
+        cls.browser = cls.pw.chromium.launch(channel=os.environ.get("PW_CHANNEL") or None)
 
     @classmethod
     def tearDownClass(cls):
