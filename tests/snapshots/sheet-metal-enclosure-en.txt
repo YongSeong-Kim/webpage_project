@@ -1,6 +1,6 @@
 # sheet-metal-enclosure-en.html
 제목: Sheet Metal Enclosures and Cases, Korea - BSTM · ASTM Engineering
-설명: BSTM Sheet Metal, Incheon, Korea. Sheet metal enclosures, cases, covers and racks for sensors, telecom and control equipment. Laser cutting, bending, welding. Prototypes from 1 piece.
+설명: BSTM Sheet Metal, Incheon, Korea. Sheet metal enclosures, cases, covers and racks for sensors, telecom and control equipment. Laser cutting, bending, welding. Send us your drawing for a quote.
 
 ## 글
 [사진 assets/img/company_logo/ASTM_LOGO_copy_trim.png | ASTM Engineering]
@@ -37,7 +37,7 @@ Welding (welding robot)
 Inner brackets and machined parts
 Please send
 Drawing (STEP, DWG, PDF)
-Quantity (prototype of 1 is ok)
+Quantity
 Material, finish, delivery date
 If a shape is hard to make, we suggest where to split or weld
 Request a quote
