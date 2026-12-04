@@ -5,20 +5,17 @@ date: 2026-12-04
 photo: factory/floor.jpg
 related: machining-and-sheet-metal, sheet-metal, sheet-metal-enclosure
 ---
-Automation machines, server racks and telecom enclosures have two kinds of parts. Sheet metal parts that are cut, bent and welded, and machined parts made on CNC machines.
+Automation machines, server racks and telecom enclosures have two kinds of parts in them. Sheet metal parts that are cut, bent and welded, and machined parts made on CNC.
 
-Usually people order them from a sheet metal shop and a machine shop separately. This makes extra work.
+Most people order the sheet metal from a sheet metal shop and the machining from a machine shop. Then you have two of everything to take care of.
 
 ## When you order from two shops
 
-- You have to follow up two delivery dates
-- Parts arrive separately, so you only know if they fit after assembly
-- If they do not fit, you have to decide which shop fixes it
-- When the drawing changes, you have to tell both shops again
+Two delivery dates to follow. Parts come separately, so you don't know if they fit until you assemble them. If they don't fit, the two shops have to decide who fixes it. And when the drawing changes, you have to tell both again.
 
 ## When one shop makes both
 
-ASTM Engineering (machining) and BSTM (sheet metal) work in the same place. We make the machined and sheet metal parts together, so we check the fit ourselves first and ship everything at once. If the drawing changes, you tell only one place.
+We are ASTM Engineering and we do the machining. BSTM is in the same place and does the sheet metal. So we can make the machined parts and sheet metal parts together and ship them together. You talk to one place, and if the drawing changes you only tell us.
 
 ![Machine frame](product/MCT/machine_frame.png)
 
@@ -35,7 +32,7 @@ ASTM Engineering (machining) and BSTM (sheet metal) work in the same place. We m
 
 ## Parts from our shop
 
-Some aluminum parts we made in our shop recently.
+Some aluminum parts we machined in our shop not long ago.
 
 !video[Three aluminum parts (CNC lathe, OD 75 mm / machining center, 120×20×8 and 220×120×25)](video/aluminum-parts-3.mp4 column/aluminum-parts-cover.jpg)
 
@@ -43,8 +40,6 @@ Some aluminum parts we made in our shop recently.
 
 ## Things we have made
 
-- Automation machine frames and parts
-- Server racks, liquid cooling racks
-- Telecom enclosures
+We have made frames and parts for automation machines, server racks and liquid cooling racks, and telecom enclosures.
 
-If you have drawings with both machined and sheet metal parts, please send them together. We look at them together and send one quote.
+If your drawings have both machining and sheet metal, please send them all at once. We look at them together and send you one quote.
