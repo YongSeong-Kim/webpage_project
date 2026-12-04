@@ -31,7 +31,7 @@ CNC旋盤、マシニングセンタ、ガンドリル加工から、レーザ�
 お問い合わせ
 日本のお客様へ
 韓国・仁川の自社工場で、切削加工（CNC旋盤・マシニング・ガンドリル）と板金加工（レーザー切断・曲げ・溶接）をまとめてお受けしています。
-RK様をはじめ、日本のお客様の部品を製作しています。
+日本のお客様の部品も製作しています。
 図面（DXF・DWG・STEP・PDF）をメールでお送りいただければ、お見積りいたします。
 切削部品と板金部品を一か所で製作できるので、別々に手配する手間が減ります。
 日本語・英語でのお問い合わせも承ります。
@@ -85,7 +85,6 @@ AMADA PEGA-357
 AMADA RG-100
 取引先
 [사진 assets/img/clients/toshiba.gif | ]
-[사진 assets/img/clients/rk_logo.png | ]
 [사진 assets/img/clients/harmo.svg | ]
 [사진 assets/img/clients/worldstartech.png | ]
 [사진 assets/img/clients/mini-circuits.png | ]
