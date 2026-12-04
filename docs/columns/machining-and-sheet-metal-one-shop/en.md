@@ -15,7 +15,7 @@ Two delivery dates to follow. Parts come separately, so you don't know if they f
 
 ## When one shop makes both
 
-We are ASTM Engineering and we do the machining. BSTM is in the same place and does the sheet metal. So we can make the machined parts and sheet metal parts together and ship them together. You talk to one place, and if the drawing changes you only tell us.
+We are ASTM Engineering and we do the machining. BSTM is in the same place and does the sheet metal. So we make the machined parts and sheet metal parts together, check the fit ourselves first, and then ship them together. You talk to one place, and if the drawing changes you only tell us.
 
 ![Machine frame](product/MCT/machine_frame.png)
 
