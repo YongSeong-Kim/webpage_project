@@ -37,6 +37,7 @@ Gun drilling machine
 Gun drilling at ASTM Engineering
 We have a gun drilling machine in our shop in Incheon, Korea. We drill along the length of long plates and blocks, and make deep holes in blocks and shafts.
 After gun drilling, the rest of the part is finished on our machining centers and CNC lathes in the same shop. You do not need to send the part to another company for the other work.
+Factory tour of ASTM Engineering (CNC turning, sheet metal, milling and drilling)
 What to send for a quote
 Drawing (PDF, DWG, STEP etc.)
 Hole diameter, depth and tolerance (please write it if it is not on the drawing)

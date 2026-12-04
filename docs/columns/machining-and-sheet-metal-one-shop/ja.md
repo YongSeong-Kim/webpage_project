@@ -31,6 +31,8 @@ ASTMエンジニアリング（機械加工）とBSTM（板金）は同じ場所
 
 ![板金曲げ（BSTM）](factory/press_brake.jpg)
 
+!youtube[板金：パンチング、曲げ、筐体の完成（BSTM）](LfDy-eASaRw 2026-11-01 short)
+
 ## 工場で製作した加工品
 
 最近、当社の工場で製作したアルミ加工品です。

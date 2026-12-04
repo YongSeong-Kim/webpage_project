@@ -27,6 +27,8 @@ related: gun-drilling, mct-machining
 
 건드릴로 구멍을 낸 뒤 나머지 가공은 같은 공장의 MCT(머시닝센터)와 CNC 선반으로 이어서 합니다. 구멍과 나머지 가공을 다른 업체에 나눠 맡기지 않아도 됩니다.
 
+!youtube[ASTM엔지니어링 공장 둘러보기 (CNC 선반, 판금, 밀링·드릴 가공)](RomgY8cbD_I 2026-10-25)
+
 ## 견적 받을 때 보내 주시면 좋은 것
 
 - 도면 (PDF, DWG, STEP 등)

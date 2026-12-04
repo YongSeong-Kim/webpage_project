@@ -31,6 +31,8 @@ ASTM Engineering (machining) and BSTM (sheet metal) work in the same place. We m
 
 ![Bending (BSTM)](factory/press_brake.jpg)
 
+!youtube[Sheet metal: punching, bending, finished enclosure (BSTM)](LfDy-eASaRw 2026-11-01 short)
+
 ## Parts from our shop
 
 Some aluminum parts we made in our shop recently.

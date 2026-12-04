@@ -42,6 +42,7 @@ Sheet metal (BSTM): TRUMPF laser, AMADA PEGA-357 punch, AMADA RG-100 press brake
 Machining (ASTM Engineering)
 [사진 assets/img/factory/press_brake.jpg | Bending (BSTM)]
 Bending (BSTM)
+Sheet metal: punching, bending, finished enclosure (BSTM)
 Parts from our shop
 Some aluminum parts we made in our shop recently.
 Three aluminum parts (CNC lathe, OD 75 mm / machining center, 120×20×8 and 220×120×25)

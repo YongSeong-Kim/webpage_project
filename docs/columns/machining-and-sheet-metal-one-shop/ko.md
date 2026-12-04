@@ -31,6 +31,8 @@ ASTM엔지니어링(가공)과 BSTM(판금)은 같은 곳에서 일합니다. �
 
 ![판금 절곡 (BSTM)](factory/press_brake.jpg)
 
+!youtube[판금 과정: 펀칭, 절곡, 함체 완성 (BSTM)](LfDy-eASaRw 2026-11-01 short)
+
 ## 공장에서 만든 가공품
 
 최근 저희 공장에서 만든 알루미늄 가공품입니다.

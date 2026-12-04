@@ -15,6 +15,8 @@
     ---
     본문: 빈 줄로 문단 구분. "## 소제목", "### 작은 제목", "- 목록", "![설명](product/MCT/4.jpg)", **굵게**, [글자](주소)
           영상: "!video[설명](video/파일.mp4 column/표지.jpg)" (영상은 assets/video, 표지는 assets/img 아래)
+          유튜브: "!youtube[설명](영상ID 올린날짜)" 가로 영상, "!youtube[설명](영상ID 올린날짜 short)" 쇼츠
+                  (예: !youtube[공장 둘러보기](RomgY8cbD_I 2026-10-25)) → 구글용 VideoObject도 같이 붙음
 
 만드는 것
 - 글: column-<글이름>.html / -en.html / -ja.html (hreflang으로 세 언어 짝)
@@ -60,7 +62,7 @@ T = {
                org="ASTMエンジニアリング"),
 }
 HOME = {"ko": "index.html", "en": "en.html", "ja": "ja.html"}
-CSS_VER = "20261204"
+CSS_VER = "20261205"
 
 
 def esc(s):
@@ -103,6 +105,14 @@ def inline(s):
     return s
 
 
+YT_RE = re.compile(r"!youtube\[([^\]]*)\]\(([A-Za-z0-9_-]{11}) (\d{4}-\d{2}-\d{2})( short)?\)")
+
+
+def youtube_list(body):
+    """본문 속 유튜브 영상들 → [(설명, ID, 날짜, 쇼츠여부)]"""
+    return [(m.group(1), m.group(2), m.group(3), bool(m.group(4))) for m in YT_RE.finditer(body)]
+
+
 def md_to_html(body, alt_default, lang):
     out = []
     for block in re.split(r"\n\s*\n", body.strip()):
@@ -116,6 +126,13 @@ def md_to_html(body, alt_default, lang):
             out.append(f"<h2>{inline(first[3:])}</h2>")
         elif all(l.startswith("- ") for l in lines):
             out.append("<ul>\n" + "\n".join(f"  <li>{inline(l[2:])}</li>" for l in lines) + "\n</ul>")
+        elif YT_RE.fullmatch(first) and len(lines) == 1:
+            cap, vid, _, short = YT_RE.fullmatch(first).groups()
+            out.append(f'<figure class="col-fig col-yt{" col-yt-short" if short else ""}"><div class="col-yt-box">'
+                       f'<iframe src="https://www.youtube-nocookie.com/embed/{vid}" title="{esc(cap or alt_default)}" '
+                       f'loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" '
+                       f'referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>'
+                       + (f"<figcaption>{esc(cap)}</figcaption>" if cap else "") + "</figure>")
         elif re.fullmatch(r"!video\[([^\]]*)\]\((\S+) (\S+)\)", first) and len(lines) == 1:
             # !video[설명](video/파일.mp4 column/표지.jpg) — 영상은 assets/video, 표지는 assets/img 아래
             cap, src, poster = re.fullmatch(r"!video\[([^\]]*)\]\((\S+) (\S+)\)", first).groups()
@@ -238,6 +255,11 @@ def build_article(root, a, lang):
             {"@type": "ListItem", "position": 1, "name": t["home"], "item": clean(HOME[lang])},
             {"@type": "ListItem", "position": 2, "name": t["nav"], "item": clean(url("column", lang))},
             {"@type": "ListItem", "position": 3, "name": c["title"], "item": clean(me)}]}]}
+    for cap, vid, day, _ in youtube_list(c["body"]):
+        ld["@graph"].append({"@type": "VideoObject", "name": cap or c["title"], "description": cap or c["desc"],
+                             "thumbnailUrl": f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg", "uploadDate": day,
+                             "embedUrl": f"https://www.youtube.com/embed/{vid}",
+                             "url": f"https://www.youtube.com/watch?v={vid}"})
     head = page_head(root, lang, f"{c['title']} | {t['org']}", c["desc"], a["slug"], img, ld, og_type="article")
     rel = "\n".join(f'            <li><a href="{url(s, lang)}">{esc(service_name(root, s, lang))}</a></li>' for s in c["related"])
     rel_box = f"""        <div class="svc-others">

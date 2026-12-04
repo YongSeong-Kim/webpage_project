@@ -27,6 +27,8 @@ We have a gun drilling machine in our shop in Incheon, Korea. We drill along the
 
 After gun drilling, the rest of the part is finished on our machining centers and CNC lathes in the same shop. You do not need to send the part to another company for the other work.
 
+!youtube[Factory tour of ASTM Engineering (CNC turning, sheet metal, milling and drilling)](RomgY8cbD_I 2026-10-25)
+
 ## What to send for a quote
 
 - Drawing (PDF, DWG, STEP etc.)
