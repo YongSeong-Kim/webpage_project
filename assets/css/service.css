@@ -71,3 +71,5 @@ html[lang="ko"] .only-en, html[lang="ja"] .only-en { display: none; }
 .col-all { margin-top: 32px; }
 .col-list .svc-tile-body small { display: block; }
 @media (max-width: 575px) { .col-body { font-size: 16px; } .col-body h1 { font-size: 24px; } }
+.col-video video { display: block; width: 100%; max-width: 360px; margin: 0 auto; border-radius: 8px; background: #222; aspect-ratio: 9 / 16; }
+.col-video figcaption { text-align: center; }

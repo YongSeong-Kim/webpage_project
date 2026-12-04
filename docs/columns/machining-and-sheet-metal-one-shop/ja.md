@@ -2,7 +2,7 @@
 title: 切削部品と板金部品を一か所に依頼するメリット
 desc: 装置フレーム、ラック、筐体のように、切削部品と板金部品の両方が入る製品を一か所に依頼すると何が楽になるのかをまとめました。
 date: 2026-12-04
-photo: product/sheet-metal/automation_machine_frame.png
+photo: factory/floor.jpg
 related: machining-and-sheet-metal, sheet-metal, sheet-metal-enclosure
 draft: true
 ---
@@ -21,12 +21,24 @@ draft: true
 
 ASTMエンジニアリング（機械加工）とBSTM（板金）は同じ場所で仕事をしています。切削部品と板金部品を一緒に製作するので、組み付けの確認を当社で先に行い、まとめて納品します。図面が変わっても、ご連絡は一か所だけで済みます。
 
-![自動化装置のフレーム](product/sheet-metal/automation_machine_frame.png)
+![装置フレーム](product/MCT/machine_frame.png)
 
 ## 対応できる作業
 
 - 機械加工（ASTMエンジニアリング）：CNC旋盤、マシニング、ガンドリル
 - 板金（BSTM）：TRUMPFレーザー、AMADA PEGA-357パンチング、AMADA RG-100曲げ、PEM圧入、溶接ロボット
+
+![機械加工（ASTMエンジニアリング）](factory/cnc_row.jpg)
+
+![板金曲げ（BSTM）](factory/press_brake.jpg)
+
+## 工場で製作した加工品
+
+最近、当社の工場で製作したアルミ加工品です。
+
+!video[アルミ加工品3種（複合CNC旋盤 外径Ø75、マシニング 120×20×8、220×120×25）](video/aluminum-parts-3.mp4 column/aluminum-parts-cover.jpg)
+
+![マシニングで加工したアルミプレート](column/aluminum-plate.jpg)
 
 ## これまでの製作例
 

@@ -14,6 +14,7 @@
     draft: true                          (확인 전이면 true. 공개하려면 지우거나 false)
     ---
     본문: 빈 줄로 문단 구분. "## 소제목", "### 작은 제목", "- 목록", "![설명](product/MCT/4.jpg)", **굵게**, [글자](주소)
+          영상: "!video[설명](video/파일.mp4 column/표지.jpg)" (영상은 assets/video, 표지는 assets/img 아래)
 
 만드는 것
 - 글: column-<글이름>.html / -en.html / -ja.html (hreflang으로 세 언어 짝)
@@ -115,6 +116,13 @@ def md_to_html(body, alt_default, lang):
             out.append(f"<h2>{inline(first[3:])}</h2>")
         elif all(l.startswith("- ") for l in lines):
             out.append("<ul>\n" + "\n".join(f"  <li>{inline(l[2:])}</li>" for l in lines) + "\n</ul>")
+        elif re.fullmatch(r"!video\[([^\]]*)\]\((\S+) (\S+)\)", first) and len(lines) == 1:
+            # !video[설명](video/파일.mp4 column/표지.jpg) — 영상은 assets/video, 표지는 assets/img 아래
+            cap, src, poster = re.fullmatch(r"!video\[([^\]]*)\]\((\S+) (\S+)\)", first).groups()
+            out.append(f'<figure class="col-fig col-video"><video controls playsinline preload="none" '
+                       f'poster="assets/img/{esc(poster)}" aria-label="{esc(cap or alt_default)}">'
+                       f'<source src="assets/{esc(src)}" type="video/mp4"></video>'
+                       + (f"<figcaption>{esc(cap)}</figcaption>" if cap else "") + "</figure>")
         elif re.fullmatch(r"!\[([^\]]*)\]\(([^)]+)\)", first) and len(lines) == 1:
             alt, src = re.fullmatch(r"!\[([^\]]*)\]\(([^)]+)\)", first).groups()
             out.append(f'<figure class="col-fig"><img src="assets/img/{esc(src)}" alt="{esc(alt or alt_default)}" loading="lazy">'
