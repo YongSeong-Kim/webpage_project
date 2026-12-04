@@ -1,0 +1,102 @@
+# column-gun-drilling-deep-holes-ja.html
+제목: ガンドリル加工とは？深穴を普通のドリルではなくガンドリルで加工する理由 | ASTMエンジニアリング
+설명: 径に対してとても深い穴は、普通のドリルでは加工が難しくなります。ガンドリルの仕組み、使われる部品、お見積りの際にお送りいただきたいものをまとめました。
+
+## 글
+[사진 assets/img/company_logo/ASTM_LOGO_copy_trim.png | ASTM Engineering]
+[사진 assets/img/company_logo/bstm_sheetmetal_transparent.png | BSTM Sheet Metal]
+About
+가공 분야
+칼럼
+Product
+R&D
+Equipment
+Contact
+Language
+Kor
+Eng
+Ja
+コラム
+ホーム
+コラム
+ガンドリル加工とは？深穴を普通のドリルではなくガンドリルで加工する理由
+ガンドリル加工とは？深穴を普通のドリルではなくガンドリルで加工する理由
+2026-12-04
+· ASTMエンジニアリング
+[사진 assets/img/product/Gundrill/1.jpg | ガンドリル加工とは？深穴を普通のドリルではなくガンドリルで加工する理由]
+長いプレートやシャフトに、長手方向の穴が必要になることがあります。金型の冷却穴、油圧ブロックの油路、長いシャフトの中心穴などです。径に対してとても深い穴は、一般的にガンドリルで加工します。
+普通のドリルで深く加工すると
+普通のドリルで深く入ると、切りくずが穴の外に出にくくなります。切りくずが詰まると、ドリルが折れたり穴が曲がったりしやすくなります。そのため何度もドリルを抜いて切りくずを出す必要があり、深くなるほど時間がかかり、まっすぐ加工するのも難しくなります。
+ガンドリルの仕組み
+ガンドリルは、刃が片側だけにある細長いドリルです。工具の中の穴から切削油を高い圧力で送り、切りくずは工具の横のV溝に沿って外に押し出されます。切りくずが出続けるので一度に深く加工でき、穴はまっすぐ、内面もきれいに仕上がります。
+径に対して深い穴（一般的に径の10倍を超える穴）
+まっすぐでなければならない長い穴
+内面をきれいに仕上げたい穴
+[사진 assets/img/equipment/gundrill.jpg | ガンドリル専用機]
+ガンドリル専用機
+ASTMエンジニアリングのガンドリル加工
+韓国・仁川の自社工場にガンドリル専用機があります。長いプレートやブロックの長手方向の穴あけ、ブロックやシャフトの深穴加工を行っています。
+ガンドリルで穴をあけた後の残りの加工は、同じ工場のマシニングセンタとCNC旋盤で続けて行います。穴あけとその他の加工を別々の会社に分けて手配する必要はありません。
+お見積りの際にお送りいただきたいもの
+図面（PDF、DWG、STEPなど）
+穴の径、深さ、公差（図面にない場合は別途ご記入ください）
+材質
+数量と納期
+図面をメールでお送りいただければ、ガンドリルで加工できるか確認のうえお見積りします。
+お見積り
+図面（PDF、DWG、STEPなど）、数量、納期をメールでお送りください。確認のうえお見積りします。
+メール:
+sskim@astm-eng.com
+· 電話:
++82 10 9077 2445
+お見積り依頼
+関連する加工分野
+ガンドリル加工
+マシニング加工
+‹ コラム一覧
+Address
+140-25, Neungheodae-ro 625beon-gil, Namdong-gu
+Incheon, Republic of Korea
+Contact
+Phone
+:
++82 010 9077 2445
+Email
+:
+tedsskim@hanmail.net
+Email
+:
+sskim@astm-eng.com
+Opening Hours
+Mon-Sun
+:
+07AM- 08PM
+Follow Us
+© Copyright
+ASTM
+.
+All Rights Reserved
+Designed by Yongseong
+문의하기
+
+## 링크
+#
+about.html
+column-ja.html
+column.html
+contact.html
+contact.html#contact-form
+equipment.html
+gun-drilling-ja.html
+https://www.instagram.com/astm.engineering/
+https://www.linkedin.com/in/seungsoo-kim-92091b19
+https://www.threads.com/@astm.engineering
+https://www.youtube.com/@ASTMEngineering
+index.html
+ja.html
+mailto:sskim@astm-eng.com
+mct-machining-ja.html
+product.html
+research.html
+services.html
+tel:+821090772445

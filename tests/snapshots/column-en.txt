@@ -20,6 +20,14 @@ Column
 Home
 Column
 Short notes from our shop. Things that help before you order machined or sheet metal parts.
+[사진 assets/img/factory/floor.jpg | Machined Parts and Sheet Metal Parts from One Shop]
+Machined Parts and Sheet Metal Parts from One Shop
+Machine frames, racks and enclosures need both machined and sheet metal parts. Why it is easier to order them from one place.
+2026-12-04 · Read ›
+[사진 assets/img/product/Gundrill/1.jpg | What Is Gun Drilling? Why Deep Holes Need a Gun Drill]
+What Is Gun Drilling? Why Deep Holes Need a Gun Drill
+Very deep holes are hard to make with a normal drill. How a gun drill is different, what parts use it, and what to send us for a quote.
+2026-12-04 · Read ›
 Request a quote
 Email us your drawing (PDF, DWG, STEP etc.), quantity and delivery date. We will check it and send a quote.
 Email:
@@ -55,6 +63,8 @@ Designed by Yongseong
 ## 링크
 #
 about.html
+column-gun-drilling-deep-holes-en.html
+column-machining-and-sheet-metal-one-shop-en.html
 column.html
 contact.html
 contact.html#contact-form

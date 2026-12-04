@@ -28,6 +28,8 @@
 
 ## Columns
 - [Column list](https://astm-eng.com/column-en) (Korean: https://astm-eng.com/column, Japanese: https://astm-eng.com/column-ja)
+- [Machined Parts and Sheet Metal Parts from One Shop](https://astm-eng.com/column-machining-and-sheet-metal-one-shop-en) (Korean: https://astm-eng.com/column-machining-and-sheet-metal-one-shop, Japanese: https://astm-eng.com/column-machining-and-sheet-metal-one-shop-ja)
+- [What Is Gun Drilling? Why Deep Holes Need a Gun Drill](https://astm-eng.com/column-gun-drilling-deep-holes-en) (Korean: https://astm-eng.com/column-gun-drilling-deep-holes, Japanese: https://astm-eng.com/column-gun-drilling-deep-holes-ja)
 
 ## Contact
 - Address: 140-25, Neungheodae-ro 625beon-gil, Namdong-gu, Incheon, Republic of Korea

@@ -4,7 +4,6 @@ desc: Machine frames, racks and enclosures need both machined and sheet metal pa
 date: 2026-12-04
 photo: factory/floor.jpg
 related: machining-and-sheet-metal, sheet-metal, sheet-metal-enclosure
-draft: true
 ---
 Automation machines, server racks and telecom enclosures have two kinds of parts. Sheet metal parts that are cut, bent and welded, and machined parts made on CNC machines.
 

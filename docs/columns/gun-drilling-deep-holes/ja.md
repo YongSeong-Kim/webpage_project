@@ -4,7 +4,6 @@ desc: 径に対してとても深い穴は、普通のドリルでは加工が�
 date: 2026-12-04
 photo: product/Gundrill/1.jpg
 related: gun-drilling, mct-machining
-draft: true
 ---
 長いプレートやシャフトに、長手方向の穴が必要になることがあります。金型の冷却穴、油圧ブロックの油路、長いシャフトの中心穴などです。径に対してとても深い穴は、一般的にガンドリルで加工します。
 

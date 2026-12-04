@@ -4,7 +4,6 @@ desc: Very deep holes are hard to make with a normal drill. How a gun drill is d
 date: 2026-12-04
 photo: product/Gundrill/1.jpg
 related: gun-drilling, mct-machining
-draft: true
 ---
 Sometimes a part needs a hole along its full length. Cooling holes in molds, oil passages in hydraulic blocks, a center hole in a long shaft. When the hole is very deep compared to its diameter, it is usually made with a gun drill.
 

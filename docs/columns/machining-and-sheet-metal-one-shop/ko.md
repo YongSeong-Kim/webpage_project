@@ -4,7 +4,6 @@ desc: 장비 프레임, 랙, 함체처럼 가공 부품과 판금 부품이 같�
 date: 2026-12-04
 photo: factory/floor.jpg
 related: machining-and-sheet-metal, sheet-metal, sheet-metal-enclosure
-draft: true
 ---
 자동화 장비, 서버 랙, 통신 장비 함체 같은 제품에는 두 종류의 부품이 같이 들어갑니다. 철판을 자르고 접고 용접한 판금 부품, 그리고 CNC로 깎은 가공 부품입니다.
 

@@ -4,7 +4,6 @@ desc: 지름에 비해 아주 깊은 구멍은 일반 드릴로 뚫기 어렵습
 date: 2026-12-04
 photo: product/Gundrill/1.jpg
 related: gun-drilling, mct-machining
-draft: true
 ---
 긴 플레이트나 축에 길이 방향으로 구멍을 내야 할 때가 있습니다. 금형 냉각수 구멍, 유압 블록의 유로, 긴 축의 중심 구멍 같은 것들입니다. 이렇게 지름에 비해 아주 깊은 구멍은 보통 건드릴로 뚫습니다.
 

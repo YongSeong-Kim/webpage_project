@@ -1,0 +1,113 @@
+# column-machining-and-sheet-metal-one-shop-en.html
+제목: Machined Parts and Sheet Metal Parts from One Shop | ASTM Engineering
+설명: Machine frames, racks and enclosures need both machined and sheet metal parts. Why it is easier to order them from one place.
+
+## 글
+[사진 assets/img/company_logo/ASTM_LOGO_copy_trim.png | ASTM Engineering]
+[사진 assets/img/company_logo/bstm_sheetmetal_transparent.png | BSTM Sheet Metal]
+About
+가공 분야
+칼럼
+Product
+R&D
+Equipment
+Contact
+Language
+Kor
+Eng
+Ja
+Column
+Home
+Column
+Machined Parts and Sheet Metal Parts from One Shop
+Machined Parts and Sheet Metal Parts from One Shop
+2026-12-04
+· ASTM Engineering
+[사진 assets/img/factory/floor.jpg | Machined Parts and Sheet Metal Parts from One Shop]
+Automation machines, server racks and telecom enclosures have two kinds of parts. Sheet metal parts that are cut, bent and welded, and machined parts made on CNC machines.
+Usually people order them from a sheet metal shop and a machine shop separately. This makes extra work.
+When you order from two shops
+You have to follow up two delivery dates
+Parts arrive separately, so you only know if they fit after assembly
+If they do not fit, you have to decide which shop fixes it
+When the drawing changes, you have to tell both shops again
+When one shop makes both
+ASTM Engineering (machining) and BSTM (sheet metal) work in the same place. We make the machined and sheet metal parts together, so we check the fit ourselves first and ship everything at once. If the drawing changes, you tell only one place.
+[사진 assets/img/product/MCT/machine_frame.png | Machine frame]
+Machine frame
+What we can do
+Machining (ASTM Engineering): CNC turning, CNC milling, gun drilling
+Sheet metal (BSTM): TRUMPF laser, AMADA PEGA-357 punch, AMADA RG-100 press brake, PEM insertion, welding robot
+[사진 assets/img/factory/cnc_row.jpg | Machining (ASTM Engineering)]
+Machining (ASTM Engineering)
+[사진 assets/img/factory/press_brake.jpg | Bending (BSTM)]
+Bending (BSTM)
+Parts from our shop
+Some aluminum parts we made in our shop recently.
+Three aluminum parts (CNC lathe, OD 75 mm / machining center, 120×20×8 and 220×120×25)
+[사진 assets/img/column/aluminum-plate.jpg | Aluminum plate made on a machining center]
+Aluminum plate made on a machining center
+Things we have made
+Automation machine frames and parts
+Server racks, liquid cooling racks
+Telecom enclosures
+If you have drawings with both machined and sheet metal parts, please send them together. We look at them together and send one quote.
+Request a quote
+Email us your drawing (PDF, DWG, STEP etc.), quantity and delivery date. We will check it and send a quote.
+Email:
+sskim@astm-eng.com
+· Phone:
++82 10 9077 2445
+Request a quote
+Related services
+Machining + Sheet Metal
+Sheet Metal (BSTM)
+Sheet Metal Enclosures
+‹ All columns
+Address
+140-25, Neungheodae-ro 625beon-gil, Namdong-gu
+Incheon, Republic of Korea
+Contact
+Phone
+:
++82 010 9077 2445
+Email
+:
+tedsskim@hanmail.net
+Email
+:
+sskim@astm-eng.com
+Opening Hours
+Mon-Sun
+:
+07AM- 08PM
+Follow Us
+© Copyright
+ASTM
+.
+All Rights Reserved
+Designed by Yongseong
+문의하기
+
+## 링크
+#
+about.html
+column-en.html
+column.html
+contact.html
+contact.html#contact-form
+en.html
+equipment.html
+https://www.instagram.com/astm.engineering/
+https://www.linkedin.com/in/seungsoo-kim-92091b19
+https://www.threads.com/@astm.engineering
+https://www.youtube.com/@ASTMEngineering
+index.html
+machining-and-sheet-metal-en.html
+mailto:sskim@astm-eng.com
+product.html
+research.html
+services.html
+sheet-metal-en.html
+sheet-metal-enclosure-en.html
+tel:+821090772445

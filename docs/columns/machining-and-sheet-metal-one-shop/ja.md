@@ -4,7 +4,6 @@ desc: 装置フレーム、ラック、筐体のように、切削部品と板�
 date: 2026-12-04
 photo: factory/floor.jpg
 related: machining-and-sheet-metal, sheet-metal, sheet-metal-enclosure
-draft: true
 ---
 自動化装置、サーバーラック、通信機器の筐体などには、二種類の部品が入ります。鋼板を切って曲げて溶接した板金部品と、CNCで削った切削部品です。
 

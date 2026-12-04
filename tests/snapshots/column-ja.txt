@@ -20,6 +20,14 @@ Ja
 ホーム
 コラム
 加工をご依頼いただく前に知っておくと役立つことを、現場からまとめています。
+[사진 assets/img/factory/floor.jpg | 切削部品と板金部品を一か所に依頼するメリット]
+切削部品と板金部品を一か所に依頼するメリット
+装置フレーム、ラック、筐体のように、切削部品と板金部品の両方が入る製品を一か所に依頼すると何が楽になるのかをまとめました。
+2026-12-04 · 読む ›
+[사진 assets/img/product/Gundrill/1.jpg | ガンドリル加工とは？深穴を普通のドリルではなくガンドリルで加工する理由]
+ガンドリル加工とは？深穴を普通のドリルではなくガンドリルで加工する理由
+径に対してとても深い穴は、普通のドリルでは加工が難しくなります。ガンドリルの仕組み、使われる部品、お見積りの際にお送りいただきたいものをまとめました。
+2026-12-04 · 読む ›
 お見積り
 図面（PDF、DWG、STEPなど）、数量、納期をメールでお送りください。確認のうえお見積りします。
 メール:
@@ -55,6 +63,8 @@ Designed by Yongseong
 ## 링크
 #
 about.html
+column-gun-drilling-deep-holes-ja.html
+column-machining-and-sheet-metal-one-shop-ja.html
 column.html
 contact.html
 contact.html#contact-form

@@ -20,6 +20,14 @@ Ja
 홈
 칼럼
 가공을 맡기기 전에 알아두면 좋은 것들을 현장에서 정리합니다.
+[사진 assets/img/factory/floor.jpg | 가공품과 판금품, 한 곳에 맡기면 좋은 점]
+가공품과 판금품, 한 곳에 맡기면 좋은 점
+장비 프레임, 랙, 함체처럼 가공 부품과 판금 부품이 같이 들어가는 제품을 한 곳에 맡기면 무엇이 편한지 정리했습니다.
+2026-12-04 · 읽기 ›
+[사진 assets/img/product/Gundrill/1.jpg | 건드릴 가공이란? 깊은 구멍을 일반 드릴 대신 건드릴로 뚫는 이유]
+건드릴 가공이란? 깊은 구멍을 일반 드릴 대신 건드릴로 뚫는 이유
+지름에 비해 아주 깊은 구멍은 일반 드릴로 뚫기 어렵습니다. 건드릴이 어떻게 다른지, 어떤 부품에 쓰는지, 견적 받을 때 무엇을 보내면 되는지 정리했습니다.
+2026-12-04 · 읽기 ›
 견적 문의
 도면(PDF, DWG, STEP 등), 수량, 납기를 메일로 보내 주시면 검토 후 견적드립니다.
 메일:
@@ -55,6 +63,8 @@ Designed by Yongseong
 ## 링크
 #
 about.html
+column-gun-drilling-deep-holes.html
+column-machining-and-sheet-metal-one-shop.html
 column.html
 contact.html
 contact.html#contact-form
