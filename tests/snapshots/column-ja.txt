@@ -1,0 +1,72 @@
+# column-ja.html
+제목: コラム - 切削加工・板金の話 | ASTMエンジニアリング・BSTM
+설명: 韓国・仁川のASTMエンジニアリング・BSTMによる、CNC加工、ガンドリル、板金のコラム。加工をご依頼いただく前に知っておくと役立つこと。
+
+## 글
+[사진 assets/img/company_logo/ASTM_LOGO_copy_trim.png | ASTM Engineering]
+[사진 assets/img/company_logo/bstm_sheetmetal_transparent.png | BSTM Sheet Metal]
+About
+가공 분야
+칼럼
+Product
+R&D
+Equipment
+Contact
+Language
+Kor
+Eng
+Ja
+コラム
+ホーム
+コラム
+加工をご依頼いただく前に知っておくと役立つことを、現場からまとめています。
+お見積り
+図面（PDF、DWG、STEPなど）、数量、納期をメールでお送りください。確認のうえお見積りします。
+メール:
+sskim@astm-eng.com
+· 電話:
++82 10 9077 2445
+お見積り依頼
+Address
+140-25, Neungheodae-ro 625beon-gil, Namdong-gu
+Incheon, Republic of Korea
+Contact
+Phone
+:
++82 010 9077 2445
+Email
+:
+tedsskim@hanmail.net
+Email
+:
+sskim@astm-eng.com
+Opening Hours
+Mon-Sun
+:
+07AM- 08PM
+Follow Us
+© Copyright
+ASTM
+.
+All Rights Reserved
+Designed by Yongseong
+문의하기
+
+## 링크
+#
+about.html
+column.html
+contact.html
+contact.html#contact-form
+equipment.html
+https://www.instagram.com/astm.engineering/
+https://www.linkedin.com/in/seungsoo-kim-92091b19
+https://www.threads.com/@astm.engineering
+https://www.youtube.com/@ASTMEngineering
+index.html
+ja.html
+mailto:sskim@astm-eng.com
+product.html
+research.html
+services.html
+tel:+821090772445

@@ -7,6 +7,7 @@
 [사진 assets/img/company_logo/bstm_sheetmetal_transparent.png | BSTM Sheet Metal]
 About
 Services
+Column
 Product
 R&D
 Equipment
@@ -112,6 +113,7 @@ Contact Us
 #heroCarousel
 about.html
 cnc-turning-en.html
+column.html
 contact.html
 contact.html#contact-form
 equipment.html

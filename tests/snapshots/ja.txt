@@ -7,6 +7,7 @@
 [사진 assets/img/company_logo/bstm_sheetmetal_transparent.png | BSTM Sheet Metal]
 会社紹介
 加工分野
+コラム
 製品
 研究開発
 設備
@@ -120,6 +121,7 @@ Designed by Yongseong
 #heroCarousel
 about.html
 cnc-turning-ja.html
+column.html
 contact.html
 contact.html#contact-form
 equipment.html

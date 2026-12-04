@@ -39,3 +39,4 @@ main에 올리면 GitHub Actions(`.github/workflows/deploy.yml`)가 Cloudflare P
 - 글·사진·링크를 일부러 바꿨으면 `python3 tests/check_site.py --update` 로 스냅샷을 갱신해서 같이 올린다. PR에서 `tests/snapshots/` 바뀐 부분이 곧 "화면에서 바뀐 것"이다.
 - `tests/test_language.py` — 실제 브라우저로 언어 전환(한·영·일) 시험. GitHub Actions에서 돈다(맥에서는 선택).
 - `main`에 올리면 시험 → 통과해야 배포. 실패하면 배포 안 됨.
+- 2026-12-04: 칼럼(한·영·일) 추가. 검색(구글·야후 재팬·빙·네이버)으로 손님이 들어오게 글을 홈페이지에 쌓는다. 글은 `docs/columns/<글이름>/ko.md·en.md·ja.md`에 쓰고 `python3 docs/gen_column_pages.py`로 만든다(`draft: true`인 글은 빠짐, `--preview <폴더>`로 초안까지 넣은 사본을 만들어 확인). 모든 페이지 메뉴에 '칼럼'(nav.column), sitemap·llms.txt 자동 갱신. gen_service_pages.py·gen_main_pages.py를 돌린 뒤에는 gen_column_pages.py도 다시 돌린다. 배포 때 바뀐 페이지 주소를 IndexNow(api.indexnow.org + 네이버 서치어드바이저)로 알린다. 구글은 서치콘솔에서 색인 요청을 따로 한다.

@@ -26,6 +26,9 @@
 - [Machining + Sheet Metal / 가공 + 판금](https://astm-eng.com/machining-and-sheet-metal-en) (Korean: https://astm-eng.com/machining-and-sheet-metal)
 - [Contact / Request a quote](https://astm-eng.com/contact): inquiry form
 
+## Columns
+- [Column list](https://astm-eng.com/column-en) (Korean: https://astm-eng.com/column, Japanese: https://astm-eng.com/column-ja)
+
 ## Contact
 - Address: 140-25, Neungheodae-ro 625beon-gil, Namdong-gu, Incheon, Republic of Korea
 - Email: sskim@astm-eng.com

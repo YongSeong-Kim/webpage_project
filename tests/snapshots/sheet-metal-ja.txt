@@ -7,6 +7,7 @@
 [사진 assets/img/company_logo/bstm_sheetmetal_transparent.png | BSTM Sheet Metal]
 About
 가공 분야
+칼럼
 Product
 R&D
 Equipment
@@ -100,6 +101,7 @@ assets/img/equipment/trumpf-laser_machine.png
 assets/img/factory/pega357.jpg
 assets/img/product/sheet-metal/wireless_repeater_enclosure.jpg
 cnc-turning-ja.html
+column.html
 contact.html
 contact.html#contact-form
 equipment.html

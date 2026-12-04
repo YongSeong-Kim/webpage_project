@@ -7,6 +7,7 @@
 [사진 assets/img/company_logo/bstm_sheetmetal_transparent.png | BSTM Sheet Metal]
 About
 가공 분야
+칼럼
 Product
 R&D
 Equipment
@@ -94,6 +95,7 @@ assets/img/product/MCT/automation_equipment.png
 assets/img/product/sheet-metal/automation_machine_frame.png
 assets/img/product/sheet-metal/server_rack.jpg
 cnc-turning.html
+column.html
 contact.html
 contact.html#contact-form
 equipment.html

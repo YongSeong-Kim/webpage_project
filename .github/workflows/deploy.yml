@@ -19,6 +19,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # 이번에 바뀐 페이지를 찾으려고 (IndexNow)
       - name: 올릴 파일만 모으기
         run: |
           mkdir dist
@@ -33,3 +35,28 @@ jobs:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ env.CLOUDFLARE_ACCOUNT_ID }}
           command: pages deploy dist --project-name=astm-eng --branch=main
+      # 바뀐 페이지 주소를 IndexNow로 알린다 → 빙·네이버·얀덱스 등이 같이 받는다 (구글은 서치콘솔에서 따로 요청)
+      # 키 파일: 37189941265a423485525551359b9095.txt (사이트 맨 위)
+      - name: 검색엔진에 바뀐 주소 알리기 (IndexNow)
+        if: github.event_name == 'push'
+        continue-on-error: true
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          KEY=37189941265a423485525551359b9095
+          if git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            FILES=$(git diff --name-only --diff-filter=AM "$BEFORE" HEAD -- '*.html' | grep -v '/' || true)
+          else
+            FILES=""
+          fi
+          URLS=$(for f in $FILES; do
+            case "$f" in google*|naver*|sample-inner-page.html|privacy.html) continue;; esac
+            if [ "$f" = index.html ]; then echo "https://astm-eng.com/"; else echo "https://astm-eng.com/${f%.html}"; fi
+          done)
+          if [ -z "$URLS" ]; then echo "바뀐 페이지 없음"; exit 0; fi
+          echo "$URLS"
+          BODY=$(python3 -c 'import json,sys; print(json.dumps({"host":"astm-eng.com","key":sys.argv[1],"keyLocation":"https://astm-eng.com/"+sys.argv[1]+".txt","urlList":sys.stdin.read().split()}))' "$KEY" <<< "$URLS")
+          sleep 30   # 새 페이지가 Cloudflare에 퍼질 시간
+          for EP in https://api.indexnow.org/indexnow https://searchadvisor.naver.com/indexnow; do
+            echo "→ $EP"; curl -sS -o /dev/null -w "%{http_code}\n" -X POST "$EP" -H "Content-Type: application/json; charset=utf-8" -d "$BODY"
+          done

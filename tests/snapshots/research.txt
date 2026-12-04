@@ -7,6 +7,7 @@
 [사진 assets/img/company_logo/bstm_sheetmetal_transparent.png | BSTM Sheet Metal]
 About
 가공 분야
+칼럼
 Product
 R&D
 Equipment
@@ -76,6 +77,7 @@ assets/img/research/harmonic_gear_1.PNG
 assets/img/research/harmonic_gear_2.PNG
 assets/img/research/planetary_gear_1.PNG
 assets/img/research/planetary_gear_2.PNG
+column.html
 contact.html
 contact.html#contact-form
 equipment.html
