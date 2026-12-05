@@ -41,6 +41,7 @@ Mon-Sat: 11AM
 - 23PM
 Sunday: Closed
 Follow Us
+note で工場の話を書いています
 © Copyright
 Yummy
 . All Rights Reserved
@@ -58,4 +59,5 @@ BootstrapMade
 #hero
 #menu
 https://bootstrapmade.com/
+https://note.com/astm_eng
 index.html
