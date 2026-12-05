@@ -80,6 +80,7 @@ Mon-Sun
 :
 07AM- 08PM
 Follow Us
+note で工場の話を書いています
 © Copyright
 ASTM
 .
@@ -100,6 +101,7 @@ contact.html
 contact.html#contact-form
 equipment.html
 gun-drilling-ja.html
+https://note.com/astm_eng
 https://www.instagram.com/astm.engineering/
 https://www.linkedin.com/in/seungsoo-kim-92091b19
 https://www.threads.com/@astm.engineering

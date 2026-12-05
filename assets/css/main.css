@@ -1972,3 +1972,8 @@ Make all right containers behave like the left ones
   opacity: 0.85;
   color: #fff;
 }
+
+/* 일본어 화면에서만 보이는 것 (note 링크 등). service.css와 같은 규칙을 모든 페이지에 */
+html:not([lang="ja"]) .only-ja { display: none; }
+.footer .footer-note { margin-top: 12px; font-size: 14px; }
+.footer .footer-note a { color: inherit; text-decoration: underline; }
