@@ -24,15 +24,12 @@ Machined Parts and Sheet Metal Parts from One Shop
 2026-12-04
 · ASTM Engineering
 [사진 assets/img/factory/floor.jpg | Machined Parts and Sheet Metal Parts from One Shop]
-Automation machines, server racks and telecom enclosures have two kinds of parts. Sheet metal parts that are cut, bent and welded, and machined parts made on CNC machines.
-Usually people order them from a sheet metal shop and a machine shop separately. This makes extra work.
+Automation machines, server racks and telecom enclosures have two kinds of parts in them. Sheet metal parts that are cut, bent and welded, and machined parts made on CNC.
+Most people order the sheet metal from a sheet metal shop and the machining from a machine shop. Then you have two of everything to take care of.
 When you order from two shops
-You have to follow up two delivery dates
-Parts arrive separately, so you only know if they fit after assembly
-If they do not fit, you have to decide which shop fixes it
-When the drawing changes, you have to tell both shops again
+Two delivery dates to follow. Parts come separately, so you don't know if they fit until you assemble them. If they don't fit, the two shops have to decide who fixes it. And when the drawing changes, you have to tell both again.
 When one shop makes both
-ASTM Engineering (machining) and BSTM (sheet metal) work in the same place. We make the machined and sheet metal parts together, so we check the fit ourselves first and ship everything at once. If the drawing changes, you tell only one place.
+We are ASTM Engineering and we do the machining. BSTM is in the same place and does the sheet metal. So we make the machined parts and sheet metal parts together, check the fit ourselves first, and then ship them together. You talk to one place, and if the drawing changes you only tell us.
 [사진 assets/img/product/MCT/machine_frame.png | Machine frame]
 Machine frame
 What we can do
@@ -44,15 +41,13 @@ Machining (ASTM Engineering)
 Bending (BSTM)
 Sheet metal: punching, bending, finished enclosure (BSTM)
 Parts from our shop
-Some aluminum parts we made in our shop recently.
+Some aluminum parts we machined in our shop not long ago.
 Three aluminum parts (CNC lathe, OD 75 mm / machining center, 120×20×8 and 220×120×25)
 [사진 assets/img/column/aluminum-plate.jpg | Aluminum plate made on a machining center]
 Aluminum plate made on a machining center
 Things we have made
-Automation machine frames and parts
-Server racks, liquid cooling racks
-Telecom enclosures
-If you have drawings with both machined and sheet metal parts, please send them together. We look at them together and send one quote.
+We have made frames and parts for automation machines, server racks and liquid cooling racks, and telecom enclosures.
+If your drawings have both machining and sheet metal, please send them all at once. We look at them together and send you one quote.
 Request a quote
 Email us your drawing (PDF, DWG, STEP etc.), quantity and delivery date. We will check it and send a quote.
 Email:
