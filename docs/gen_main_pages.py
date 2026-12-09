@@ -36,7 +36,7 @@ LANGS = {
         site_name="ASTMエンジニアリング・BSTM"),
 }
 
-# 일본어 메인에만 들어가는 "일본 손님께" 칸 (아빠 확인: RK 이름 써도 됨, 12/2)
+# 일본어 메인에만 들어가는 "일본 손님께" 칸 (12/4: 거래처 이름은 쓰지 않음)
 JA_EXTRA = """    <!-- ja-customers:start -->
     <section id="for-japan" class="for-japan">
       <div class="container">
@@ -47,7 +47,7 @@ JA_EXTRA = """    <!-- ja-customers:start -->
           <div class="col-lg-9">
             <p>韓国・仁川の自社工場で、切削加工（CNC旋盤・マシニング・ガンドリル）と板金加工（レーザー切断・曲げ・溶接）をまとめてお受けしています。</p>
             <ul class="for-japan-list">
-              <li><i class="bi bi-check2"></i> RK様をはじめ、日本のお客様の部品を製作しています。</li>
+              <li><i class="bi bi-check2"></i> 日本のお客様の部品も製作しています。</li>
               <li><i class="bi bi-check2"></i> 図面（DXF・DWG・STEP・PDF）をメールでお送りいただければ、お見積りいたします。</li>
               <li><i class="bi bi-check2"></i> 切削部品と板金部品を一か所で製作できるので、別々に手配する手間が減ります。</li>
               <li><i class="bi bi-check2"></i> 日本語・英語でのお問い合わせも承ります。</li>

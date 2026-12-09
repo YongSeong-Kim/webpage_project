@@ -77,7 +77,6 @@ AMADA PEGA-357
 AMADA RG-100
 Clients
 [사진 assets/img/clients/toshiba.gif | ]
-[사진 assets/img/clients/rk_logo.png | ]
 [사진 assets/img/clients/harmo.svg | ]
 [사진 assets/img/clients/worldstartech.png | ]
 [사진 assets/img/clients/mini-circuits.png | ]
