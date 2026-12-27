@@ -57,7 +57,6 @@
       "footer.follow_us": "Follow Us",
       "footer.phone": "Phone",
       "footer.email": "Email",
-      "footer.mon_sun": "Mon-Sun",
       "footer.rights": "All Rights Reserved",
 
       "breadcrumb.about": "About",
@@ -121,7 +120,6 @@
       "contact.address_line": "140-25, Neungheodae-ro 625beon-gil, Namdong-gu, Incheon, Republic of Korea",
       "contact.email_us": "Email Us",
       "contact.call_us": "Call Us",
-      "contact.opening_hours": "Opening Hours",
       "contact.form.name": "Your Name",
       "contact.form.email": "Your Email",
       "contact.form.subject": "Subject",
@@ -175,7 +173,6 @@
       "footer.follow_us": "소셜",
       "footer.phone": "전화",
       "footer.email": "이메일",
-      "footer.mon_sun": "월-일",
       "footer.rights": "모든 권리 보유",
 
       "breadcrumb.about": "회사소개",
@@ -239,7 +236,6 @@
       "contact.address_line": "대한민국 인천광역시 남동구 능허대로625번길 140-25",
       "contact.email_us": "이메일",
       "contact.call_us": "전화",
-      "contact.opening_hours": "운영 시간",
       "contact.form.name": "이름",
       "contact.form.email": "이메일",
       "contact.form.subject": "제목",
@@ -293,7 +289,6 @@
       "footer.follow_us": "フォロー",
       "footer.phone": "電話",
       "footer.email": "メール",
-      "footer.mon_sun": "月-日",
       "footer.rights": "無断転載を禁じます",
 
       "breadcrumb.about": "会社紹介",
@@ -357,7 +352,6 @@
       "contact.address_line": "大韓民国 仁川広域市 南洞区 能許大路625番ギル 140-25",
       "contact.email_us": "メール",
       "contact.call_us": "電話",
-      "contact.opening_hours": "営業時間",
       "contact.form.name": "お名前",
       "contact.form.email": "メールアドレス",
       "contact.form.subject": "件名",
